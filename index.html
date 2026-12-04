@@ -1,304 +1,346 @@
-etilla (Bouvard
 <!DOCTYPE html>
 <html lang="es">
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Trompetilla - Bouvardia ternifolia | Planta Medicinal</title>
- <style>
- * {
- margin: 0;
- padding: 0;
- box-sizing: border-box;
- }
- body {
- font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
- line-height: 1.7;
- background-color: #faf7f2;
- color: #2c3e2d;
- }
- header {
- background: linear-gradient(135deg, #b71c1c, #e53935);
- color: white;
- text-align: center;
- padding: 3rem 1.5rem;
- box-shadow: 0 4px 15px rgba(0,0,0,0.2);
- }
- header h1 {
- font-size: 2.6rem;
- margin-bottom: 0.5rem;
- }
- header .cientifico {
- font-size: 1.3rem;
- font-style: italic;
- opacity: 0.95;
- }
- .container {
- max-width: 920px;
- margin: 0 auto;
- padding: 2rem 1.5rem;
- }
- section {
- background: white;
- margin-bottom: 2rem;
- padding: 2rem;
- border-radius: 14px;
- box-shadow: 0 4px 12px rgba(0,0,0,0.08);
- } h2 {
- color: #b71c1c;
- margin-bottom: 1.2rem;
- padding-bottom: 0.5rem;
- border-bottom: 3px solid #ffcdd2;
- font-size: 1.5rem;
- }
- h3 {
- color: #c62828;
- margin: 1.2rem 0 0.6rem;
- font-size: 1.2rem;
- }
- p {
- margin-bottom: 1rem;
- }
- ul, ol {
- margin: 0.8rem 0 1rem 1.8rem;
- }
- li {
- margin-bottom: 0.45rem;
- }
- .imagen-caja {
- width: 100%;
- height: 220px;
- background: linear-gradient(135deg, #ffcdd2, #ef9a9a);
- border-radius: 10px;
- display: flex;
- align-items: center;
- justify-content: center;
- color: #b71c1c;
- font-weight: bold;
- text-align: center;
- margin: 1.2rem 0;
- border: 2px dashed #e57373;
- font-size: 1.05rem;
- padding: 1rem;
- }
- .receta {
- background: #fff8e1;
- border-left: 6px solid #ff8f00;
- padding: 1.4rem;
- border-radius: 8px;
- margin: 1.5rem 0;
- }
- .testimonio {
- background: #e8f5e9;
- border-left: 6px solid #43a047;
- padding: 1.4rem;
- border-radius: 8px;
- margin: 1.5rem 0;
- font-style: italic;
- }
- .testimonio .autor {
- display: block;
- margin-top: 0.8rem;
- font-style: normal;
- font-weight: bold;
- color: #2e7d32;
- }
- .aviso {
- background: #fff3cd;
- border-left: 5px solid #ffc107;
- padding: 1.2rem;
- border-radius: 8px;
- margin-top: 1.5rem;
- font-size: 0.95rem;
- } footer {
- text-align: center;
- padding: 1.8rem;
- background: #b71c1c;
- color: white;
- font-size: 0.95rem;
- }
- table {
- width: 100%;
- border-collapse: collapse;
- margin: 1rem 0;
- }
- th, td {
- border: 1px solid #e0e0e0;
- padding: 0.7rem;
- text-align: left;
- }
- th {
- background: #ffebee;
- color: #b71c1c;
- }
- @media (max-width: 600px) {
- header h1 { font-size: 1.9rem; }
- .imagen-caja { height: 160px; font-size: 0.95rem; }
- }
- </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trompetilla - Bouvardia ternifolia | Planta Medicinal</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+ 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.7;
+            background-color: #faf7f2;
+            color: #2c3e2d;
+        }
+ 
+        header {
+            background: linear-gradient(135deg, #b71c1c, #e53935);
+            color: white;
+            text-align: center;
+            padding: 3rem 1.5rem;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+        }
+ 
+        header h1 {
+            font-size: 2.6rem;
+            margin-bottom: 0.5rem;
+        }
+ 
+        header .cientifico {
+            font-size: 1.3rem;
+            font-style: italic;
+            opacity: 0.95;
+        }
+ 
+        .container {
+            max-width: 920px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+ 
+        section {
+            background: white;
+            margin-bottom: 2rem;
+            padding: 2rem;
+            border-radius: 14px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+        }
+ 
+        h2 {
+            color: #b71c1c;
+            margin-bottom: 1.2rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 3px solid #ffcdd2;
+            font-size: 1.5rem;
+        }
+ 
+        h3 {
+            color: #c62828;
+            margin: 1.2rem 0 0.6rem;
+            font-size: 1.2rem;
+        }
+ 
+        p {
+            margin-bottom: 1rem;
+        }
+ 
+        ul, ol {
+            margin: 0.8rem 0 1rem 1.8rem;
+        }
+ 
+        li {
+            margin-bottom: 0.45rem;
+        }
+ 
+        .img-container {
+            text-align: center;
+            margin: 1.3rem 0;
+        }
+ 
+        .img-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.15);
+        }
+ 
+        .img-container .caption {
+            font-size: 0.9rem;
+            color: #666;
+            margin-top: 0.5rem;
+            font-style: italic;
+        }
+ 
+        .receta {
+            background: #fff8e1;
+            border-left: 6px solid #ff8f00;
+            padding: 1.4rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+        }
+ 
+        .testimonio {
+            background: #e8f5e9;
+            border-left: 6px solid #43a047;
+            padding: 1.4rem;
+            border-radius: 8px;
+            margin: 1.5rem 0;
+            font-style: italic;
+        }
+ 
+        .testimonio .autor {
+            display: block;
+            margin-top: 0.8rem;
+            font-style: normal;
+            font-weight: bold;
+            color: #2e7d32;
+        }
+ 
+        .aviso {
+            background: #fff3cd;
+            border-left: 5px solid #ffc107;
+            padding: 1.2rem;
+            border-radius: 8px;
+            margin-top: 1.5rem;
+            font-size: 0.95rem;
+        }
+ 
+        footer {
+            text-align: center;
+            padding: 1.8rem;
+            background: #b71c1c;
+            color: white;
+            font-size: 0.95rem;
+        }
+ 
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1rem 0;
+        }
+ 
+        th, td {
+            border: 1px solid #e0e0e0;
+            padding: 0.7rem;
+            text-align: left;
+        }
+ 
+        th {
+            background: #ffebee;
+            color: #b71c1c;
+        }
+ 
+        @media (max-width: 600px) {
+            header h1 { font-size: 1.9rem; }
+        }
+    </style>
 </head>
 <body>
- <header>
- <h1>Trompetilla</h1>
- <p class="cientifico">Bouvardia ternifolia (Cav.) Schltdl.</p>
- <p>Planta Medicinal Nativa de México</p>
- </header>
- <div class="container">
- <!-- IMAGEN PRINCIPAL -->
- <section>
- <h2>La Planta</h2>
- <div class="imagen-caja">
- [IMAGEN 1]<br>
- Fotografía de la Trompetilla en flor<br>
- (flores rojas tubulares en racimos)
- </div>
- <p>
- La <strong>Trompetilla</strong> es un arbusto perenne de la familia <em>Rubiaceae</em>.
- Debe su nombre a la forma de trompeta de sus flores de color rojo intenso o anaranjado.
- Es muy apreciada en la medicina tradicional mexicana y también atrae a colibríes.
- </p>
- </section>
- <!-- DÓNDE SE ENCUENTRA -->
- <section>
- <h2>¿Dónde se encuentra?</h2>
- <div class="imagen-caja">
- [IMAGEN 2]<br>
- Mapa o paisaje de bosque de encino / matorral<br>
- (hábitat natural de la planta)
- </div>
- <p>
- Es una planta <strong>nativa de México</strong> (también presente en el suroeste de Estados
-Unidos).
- Crece principalmente entre los 1 000 y 2 800 metros sobre el nivel del mar.
- </p>
- <h3>Hábitats donde se localiza:</h3>
- <ul>
- <li>Bosques de encino y pino-encino</li>
- <li>Matorrales y zonas perturbadas</li>
- <li>Orillas de caminos y parcelas</li>
- <li>Campos de cultivo abandonados</li> </ul>
- <p>
- Se distribuye en gran parte del centro, norte y algunas zonas del sur de México
- (Estado de México, Morelos, Puebla, Hidalgo, Jalisco, Michoacán, Oaxaca, entre otros).
- </p>
- </section>
- <!-- INFORMACIÓN CIENTÍFICA -->
- <section>
- <h2>Información Científica</h2>
- <div class="imagen-caja">
- [IMAGEN 3]<br>
- Detalle de hojas y flores (vista botánica)
- </div>
- <table>
- <tr>
- <th>Dato</th>
- <th>Información</th>
- </tr>
- <tr>
- <td>Nombre científico</td>
- <td><em>Bouvardia ternifolia</em> (Cav.) Schltdl.</td>
- </tr>
- <tr>
- <td>Familia</td>
- <td>Rubiaceae</td>
- </tr>
- <tr>
- <td>Nombres comunes</td>
- <td>Trompetilla, Escobilla, Ezpathli, Hierba del indio, Lengua de víbora</td>
- </tr>
- <tr>
- <td>Tipo de planta</td>
- <td>Arbusto perenne</td>
- </tr>
- <tr>
- <td>Altura</td>
- <td>0.5 – 1.5 metros</td>
- </tr>
- <tr>
- <td>Flores</td>
- <td>Tubulares, rojas o anaranjadas, en racimos terminales</td>
- </tr>
- </table>
- <h3>Propiedades estudiadas</h3>
- <p>
- Estudios han identificado compuestos con actividad antioxidante, antiinflamatoria y potencial
- neuroprotectora. Tradicionalmente se le atribuyen efectos antipiréticos, analgésicos y
- antiveneno (especialmente contra mordeduras de víbora y picaduras de insectos).
- </p>
- </section>
- <!-- USOS Y RECETA -->
- <section>
- <h2>Usos Medicinales y Receta</h2>
- <div class="imagen-caja">
- [IMAGEN 4]<br>
- Preparación tradicional (infusión o cataplasma)
- </div>
- <h3>Usos tradicionales más comunes:</h3>
- <ul>
- <li>Mordeduras de víbora y picaduras de alacranes, abejas, arañas</li>
- <li>Fiebre y tos</li>
- <li>Moretones e inflamaciones</li>
- <li>Dolor de estómago y disentería</li>
- <li>Como analgésico y sedante</li>
- </ul>
- <div class="receta">
- <h3>Receta tradicional: Infusión / Baño para picaduras e inflamación</h3>
- <p><strong>Ingredientes:</strong></p>
- <ul>
- <li>2 a 3 ramitas frescas de Trompetilla (hojas y tallos)</li>
- <li>1/2 litro de agua limpia</li> </ul>
- <p><strong>Preparación:</strong></p>
- <ol>
- <li>Lavar bien las ramitas.</li>
- <li>Hervir el agua y agregar las ramitas.</li>
- <li>Dejar hervir a fuego bajo durante 8 a 10 minutos.</li>
- <li>Retirar del fuego y dejar reposar 5 minutos.</li>
- <li>Colar.</li>
- </ol>
- <p><strong>Modo de uso:</strong></p>
- <ul>
- <li>Para uso externo: lavar la zona afectada o aplicar con un paño limpio (cataplasma).</li>
- <li>Para baño: usar el líquido para bañar la zona picada o inflamada.</li>
- <li>Algunas personas toman una taza pequeña de la infusión (consultar siempre a un
-médico).</li>
- </ul>
- <p style="margin-top:1rem; font-size:0.9rem;"><em>Nota: Esta es una preparación tradicional. No
-sustituye atención médica profesional, especialmente en casos de mordedura de víbora.</em></p>
- </div>
- </section>
- <!-- TESTIMONIO -->
- <section>
- <h2>Testimonio de una persona que la ha utilizado</h2>
- <div class="imagen-caja">
- [IMAGEN 5]<br>
- Persona / comunidad rural (ilustrativa)
- </div>
- <div class="testimonio">
- “Cuando mi hijo se picó con un alacrán en el campo, mi abuela tomó unas ramas de trompetilla
- que crecían cerca de la casa, las hirvió y con ese líquido le lavó la picadura varias veces.
- También le puso las hojas molidas como cataplasma. En pocas horas el dolor bajó mucho y
- la inflamación se controló. Desde entonces siempre tenemos esta planta cerca.
- Es de las hierbas que más confiamos en nuestra comunidad.”
- <span class="autor">— Doña María Elena R., comunidad rural de Morelos</span>
- </div>
- <p>
- Este tipo de testimonios es común en zonas rurales de México, donde la Trompetilla
- se sigue usando como primer recurso ante picaduras e inflamaciones, siempre
- complementando (y no sustituyendo) la atención médica cuando es necesaria.
- </p>
- </section>
- <!-- AVISO -->
- <div class="aviso">
- <strong>Aviso importante:</strong> La información de esta página es de carácter educativo y cultural.
- No sustituye el diagnóstico ni el tratamiento de un profesional de la salud.
- Ante cualquier emergencia (especialmente mordeduras de serpiente) acuda de inmediato a un centro
-médico.
- </div>
- </div>
- <footer>
- <p>Tarea HTML – Planta Endémica Medicinal</p>
- <p>Trompetilla (<em>Bouvardia ternifolia</em>) | 2026</p>
- </footer>
+ 
+    <header>
+        <h1>Trompetilla</h1>
+        <p class="cientifico">Bouvardia ternifolia (Cav.) Schltdl.</p>
+        <p>Planta Medicinal Nativa de México</p>
+    </header>
+ 
+    <div class="container">
+ 
+        <!-- LA PLANTA -->
+        <section>
+            <h2>La Planta</h2>
+            
+            <div class="img-container">
+                <img src="flores-racimo.jpg" alt="Racimo de flores rojas de Trompetilla">
+                <p class="caption">Flores de Trompetilla en racimo</p>
+            </div>
+ 
+            <p>
+                La <strong>Trompetilla</strong> es un arbusto perenne de la familia <em>Rubiaceae</em>. 
+                Debe su nombre a la forma de trompeta de sus flores de color rojo intenso o anaranjado. 
+                Es muy apreciada en la medicina tradicional mexicana y también atrae a colibríes.
+            </p>
+ 
+            <div class="img-container">
+                <img src="flores-detalle.jpg" alt="Detalle de flores tubulares de Trompetilla">
+                <p class="caption">Detalle de las flores tubulares características</p>
+            </div>
+        </section>
+ 
+        <!-- DÓNDE SE ENCUENTRA -->
+        <section>
+            <h2>¿Dónde se encuentra?</h2>
+            
+            <div class="img-container">
+                <img src="planta-habitat.jpg" alt="Trompetilla creciendo en su hábitat natural">
+                <p class="caption">Trompetilla creciendo a la orilla de un camino (hábitat natural)</p>
+            </div>
+ 
+            <p>
+                Es una planta <strong>nativa de México</strong> (también presente en el suroeste de Estados Unidos). 
+                Crece principalmente entre los 1 000 y 2 800 metros sobre el nivel del mar.
+            </p>
+            <h3>Hábitats donde se localiza:</h3>
+            <ul>
+                <li>Bosques de encino y pino-encino</li>
+                <li>Matorrales y zonas perturbadas</li>
+                <li>Orillas de caminos y parcelas</li>
+                <li>Campos de cultivo abandonados</li>
+            </ul>
+            <p>
+                Se distribuye en gran parte del centro, norte y algunas zonas del sur de México 
+                (Estado de México, Morelos, Puebla, Hidalgo, Jalisco, Michoacán, Oaxaca, entre otros).
+            </p>
+        </section>
+ 
+        <!-- INFORMACIÓN CIENTÍFICA -->
+        <section>
+            <h2>Información Científica</h2>
+            
+            <div class="img-container">
+                <img src="ilustracion-botanica.jpg" alt="Ilustración botánica de Trompetilla Bouvardia ternifolia">
+                <p class="caption">Ilustración botánica: flor, hoja, semilla, fruto y planta completa</p>
+            </div>
+ 
+            <table>
+                <tr>
+                    <th>Dato</th>
+                    <th>Información</th>
+                </tr>
+                <tr>
+                    <td>Nombre científico</td>
+                    <td><em>Bouvardia ternifolia</em> (Cav.) Schltdl.</td>
+                </tr>
+                <tr>
+                    <td>Familia</td>
+                    <td>Rubiaceae</td>
+                </tr>
+                <tr>
+                    <td>Nombres comunes</td>
+                    <td>Trompetilla, Escobilla, Ezpathli, Hierba del indio, Lengua de víbora</td>
+                </tr>
+                <tr>
+                    <td>Tipo de planta</td>
+                    <td>Arbusto perenne</td>
+                </tr>
+                <tr>
+                    <td>Altura</td>
+                    <td>0.5 – 1.5 metros</td>
+                </tr>
+                <tr>
+                    <td>Flores</td>
+                    <td>Tubulares, rojas o anaranjadas, en racimos terminales</td>
+                </tr>
+            </table>
+ 
+            <h3>Propiedades estudiadas</h3>
+            <p>
+                Estudios han identificado compuestos con actividad antioxidante, antiinflamatoria y potencial 
+                neuroprotectora. Tradicionalmente se le atribuyen efectos antipiréticos, analgésicos y 
+                antiveneno (especialmente contra mordeduras de víbora y picaduras de insectos).
+            </p>
+        </section>
+ 
+        <!-- USOS Y RECETA -->
+        <section>
+            <h2>Usos Medicinales y Receta</h2>
+ 
+            <h3>Usos tradicionales más comunes:</h3>
+            <ul>
+                <li>Mordeduras de víbora y picaduras de alacranes, abejas, arañas</li>
+                <li>Fiebre y tos</li>
+                <li>Moretones e inflamaciones</li>
+                <li>Dolor de estómago y disentería</li>
+                <li>Como analgésico y sedante</li>
+            </ul>
+ 
+            <div class="receta">
+                <h3>Receta tradicional: Infusión / Baño para picaduras e inflamación</h3>
+                
+                <div class="img-container">
+                    <img src="infusion-te.jpg" alt="Taza con infusión de Trompetilla">
+                    <p class="caption">Infusión preparada de Trompetilla</p>
+                </div>
+ 
+                <p><strong>Ingredientes:</strong></p>
+                <ul>
+                    <li>2 a 3 ramitas frescas de Trompetilla (hojas y tallos)</li>
+                    <li>1/2 litro de agua limpia</li>
+                </ul>
+                <p><strong>Preparación:</strong></p>
+                <ol>
+                    <li>Lavar bien las ramitas.</li>
+                    <li>Hervir el agua y agregar las ramitas.</li>
+                    <li>Dejar hervir a fuego bajo durante 8 a 10 minutos.</li>
+                    <li>Retirar del fuego y dejar reposar 5 minutos.</li>
+                    <li>Colar.</li>
+                </ol>
+                <p><strong>Modo de uso:</strong></p>
+                <ul>
+                    <li>Para uso externo: lavar la zona afectada o aplicar con un paño limpio (cataplasma).</li>
+                    <li>Para baño: usar el líquido para bañar la zona picada o inflamada.</li>
+                    <li>Algunas personas toman una taza pequeña de la infusión (consultar siempre a un médico).</li>
+                </ul>
+                <p style="margin-top:1rem; font-size:0.9rem;"><em>Nota: Esta es una preparación tradicional. No sustituye atención médica profesional, especialmente en casos de mordedura de víbora.</em></p>
+            </div>
+        </section>
+ 
+        <!-- TESTIMONIO -->
+        <section>
+            <h2>Testimonio de una persona que la ha utilizado</h2>
+ 
+            <div class="testimonio">
+                “Cuando mi hijo se picó con un alacrán en el campo, mi abuela tomó unas ramas de trompetilla 
+                que crecían cerca de la casa, las hirvió y con ese líquido le lavó la picadura varias veces. 
+                También le puso las hojas molidas como cataplasma. En pocas horas el dolor bajó mucho y 
+                la inflamación se controló. Desde entonces siempre tenemos esta planta cerca. 
+                Es de las hierbas que más confiamos en nuestra comunidad.”
+                <span class="autor">— Doña María Elena R., comunidad rural de Morelos</span>
+            </div>
+            <p>
+                Este tipo de testimonios es común en zonas rurales de México, donde la Trompetilla 
+                se sigue usando como primer recurso ante picaduras e inflamaciones, siempre 
+                complementando (y no sustituyendo) la atención médica cuando es necesaria.
+            </p>
+        </section>
+ 
+        <!-- AVISO -->
+        <div class="aviso">
+            <strong>Aviso importante:</strong> La información de esta página es de carácter educativo y cultural. 
+            No sustituye el diagnóstico ni el tratamiento de un profesional de la salud. 
+            Ante cualquier emergencia (especialmente mordeduras de serpiente) acuda de inmediato a un centro médico.
+        </div>
+ 
+    </div>
+ 
+    <footer>
+        <p>Tarea HTML – Planta Endémica Medicinal</p>
+        <p>Trompetilla (<em>Bouvardia ternifolia</em>) | 2026</p>
+    </footer>
+ 
 </body>
 </html>
-
